@@ -1,0 +1,72 @@
+{
+  "leaderboards": {
+    "restaurants": [
+      {
+        "name": "Taj Palace Delhi",
+        "meals": 12500,
+        "co2": 3200,
+        "badge": "gold",
+        "badgeLabel": "Gold Hero"
+      },
+      {
+        "name": "Saravana Bhavan",
+        "meals": 9800,
+        "co2": 2700,
+        "badge": "silver",
+        "badgeLabel": "Silver"
+      },
+      {
+        "name": "Barbeque Nation",
+        "meals": 7200,
+        "co2": 1900,
+        "badge": "bronze",
+        "badgeLabel": "Bronze"
+      }
+    ],
+    "volunteers": [
+      {
+        "name": "Ananya Sharma",
+        "pickups": 120,
+        "mealsDelivered": 6500,
+        "badge": "gold",
+        "badgeLabel": "Gold Hero"
+      },
+      {
+        "name": "Rohan Mehta",
+        "pickups": 95,
+        "mealsDelivered": 5200,
+        "badge": "silver",
+        "badgeLabel": "Silver"
+      },
+      {
+        "name": "Priya Verma",
+        "pickups": 80,
+        "mealsDelivered": 4800,
+        "badge": "bronze",
+        "badgeLabel": "Bronze"
+      }
+    ]
+  },
+  "counters": {
+    "mealsSaved": 10000,
+    "foodDonated": 8700,
+    "co2Reduced": 4200
+  },
+  "caseStudies": [
+    {
+      "city": "Pune",
+      "summary": "Large-scale leftovers collected across eateries \u2014 potential to feed 100k+ daily.",
+      "detail": "Pune generated ~125,000 kg of leftover/food waste daily across the city; coordinated efforts can redirect a large portion to those in need. Case study details: partnerships with local NGOs, cold-chain limitations, volunteer scheduling."
+    },
+    {
+      "city": "Mumbai",
+      "summary": "Event buffets and hotels produce high-volume surplus; logistic coordination is key.",
+      "detail": "Mumbai hosts many events; with pre-event tie-ups, caterers can pre-register surplus windows and volunteers can be scheduled ahead."
+    },
+    {
+      "city": "Nagpur",
+      "summary": "Local messes and college canteens are consistent surplus sources.",
+      "detail": "College messes produce regular surplus during semester; a structured schedule allows daily pickups."
+    }
+  ]
+}
